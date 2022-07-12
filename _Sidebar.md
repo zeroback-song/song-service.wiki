@@ -1,7 +1,7 @@
 ### 팀원 소개
 
 ### 개발 일지
-* [0712]()
+* [0712](https://github.com/zeroback-song/song-service/wiki/0712-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * [0713]()
 
 ### 개발 현황
